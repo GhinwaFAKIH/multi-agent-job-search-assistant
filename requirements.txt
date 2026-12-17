@@ -1,0 +1,8 @@
+crewai
+ddgs
+supabase
+pypdf
+pydantic>=2
+reportlab
+python-dotenv
+-r requirements-extra.txt

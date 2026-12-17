@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+data/
+applications/
+state/
+gmail_credentials.json
+*.pyc
+.env.*
+!.env.example
+*.pdf
+*.sqlite*
+*.db
+*.log
+credentials*.json
+*token*.json
+.DS_Store
